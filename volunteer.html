@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Volunteer Registration | Maharashtra Vidnyan Parishad</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: '#1d4ed8',
+            secondary: '#f97316',
+            accent: '#38bdf8',
+            dark: '#020617',
+          }
+        }
+      }
+    }
+  </script>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+</head>
+<body class="form-page font-sans antialiased">
+  <!-- Navbar -->
+  <nav class="fixed top-0 left-0 right-0 z-50 nav-glass">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16 md:h-20">
+        <a href="index.html" class="flex items-center gap-2">
+          <div class="w-10 h-10 rounded-2xl bg-gradient-to-br from-secondary via-primary to-accent flex items-center justify-center shadow-lg">
+            <span class="text-white font-bold text-xs leading-tight">MVP</span>
+          </div>
+          <span class="font-display font-bold text-xl text-white hidden sm:inline">Maharashtra Vidnyan Parishad</span>
+        </a>
+        <div class="flex items-center gap-6">
+          <a href="index.html" class="text-white/90 hover:text-white text-sm font-medium transition-colors">Home</a>
+          <a href="educator.html" class="text-white/90 hover:text-white text-sm font-medium transition-colors">Educator</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Form Section -->
+  <section class="pt-32 pb-16 px-4 min-h-screen">
+    <div class="max-w-xl mx-auto">
+      <div class="form-card rounded-3xl p-8 md:p-10">
+        <div class="text-center mb-8">
+          <p class="text-xs font-semibold tracking-[0.25em] text-primary uppercase mb-2">Volunteer</p>
+          <h1 class="font-display text-3xl md:text-4xl font-bold text-slate-900 mb-2">
+            Volunteer Registration
+          </h1>
+          <p class="text-gray-600 text-sm md:text-base">
+            Join us in spreading scientific literacy across Maharashtra.
+          </p>
+        </div>
+
+        <form id="volunteer-form" class="space-y-6" novalidate>
+          <div class="field-shell">
+            <span class="field-icon">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5.121 17.804A13.937 13.937 0 0112 16c2.5 0 4.847.655 6.879 1.804M15 10a3 3 0 11-6 0 3 3 0 016 0z"/>
+              </svg>
+            </span>
+            <input
+              type="text"
+              id="name"
+              name="name"
+              class="field-input w-full rounded-2xl border border-slate-200 bg-white/70 px-4 py-3.5 text-sm text-slate-900 shadow-sm outline-none transition focus:border-primary focus:ring-2 focus:ring-primary/15"
+              placeholder=" "
+              required
+            />
+            <label for="name" class="field-label">
+              Full Name <span class="text-red-500">*</span>
+            </label>
+            <p id="name-error" class="text-red-500 text-xs mt-1 hidden"></p>
+          </div>
+
+          <div class="field-shell">
+            <span class="field-icon">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 12H8m12-2a4 4 0 00-4-4H8a4 4 0 00-4 4v4a4 4 0 004 4h8a4 4 0 004-4v-4z"/>
+              </svg>
+            </span>
+            <input
+              type="email"
+              id="email"
+              name="email"
+              class="field-input w-full rounded-2xl border border-slate-200 bg-white/70 px-4 py-3.5 text-sm text-slate-900 shadow-sm outline-none transition focus:border-primary focus:ring-2 focus:ring-primary/15"
+              placeholder=" "
+              required
+            />
+            <label for="email" class="field-label">
+              Email <span class="text-red-500">*</span>
+            </label>
+            <p id="email-error" class="text-red-500 text-xs mt-1 hidden"></p>
+          </div>
+
+          <div class="field-shell">
+            <span class="field-icon">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498A1 1 0 0121 19.72V23a2 2 0 01-2 2h-1C9.268 25 3 18.732 3 11V6.999z"/>
+              </svg>
+            </span>
+            <input
+              type="tel"
+              id="phone"
+              name="phone"
+              class="field-input w-full rounded-2xl border border-slate-200 bg-white/70 px-4 py-3.5 text-sm text-slate-900 shadow-sm outline-none transition focus:border-primary focus:ring-2 focus:ring-primary/15"
+              placeholder=" "
+              required
+            />
+            <label for="phone" class="field-label">
+              Phone <span class="text-red-500">*</span>
+            </label>
+            <p id="phone-error" class="text-red-500 text-xs mt-1 hidden"></p>
+          </div>
+
+          <div class="field-shell">
+            <span class="field-icon">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 11c1.657 0 3-1.343 3-3S13.657 5 12 5 9 6.343 9 8s1.343 3 3 3z"/>
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19.5 10.5C19.5 16.5 12 21 12 21S4.5 16.5 4.5 10.5a7.5 7.5 0 1115 0z"/>
+              </svg>
+            </span>
+            <input
+              type="text"
+              id="city"
+              name="city"
+              class="field-input w-full rounded-2xl border border-slate-200 bg-white/70 px-4 py-3.5 text-sm text-slate-900 shadow-sm outline-none transition focus:border-primary focus:ring-2 focus:ring-primary/15"
+              placeholder=" "
+              required
+            />
+            <label for="city" class="field-label">
+              City <span class="text-red-500">*</span>
+            </label>
+            <p id="city-error" class="text-red-500 text-xs mt-1 hidden"></p>
+          </div>
+
+          <div class="field-shell">
+            <span class="field-icon">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 14l9-5-9-5-9 5 9 5z"/>
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 14l6.16-3.422A12.083 12.083 0 0112 21.5a12.083 12.083 0 01-6.16-10.922L12 14z"/>
+              </svg>
+            </span>
+            <input
+              type="text"
+              id="qualification"
+              name="qualification"
+              class="field-input w-full rounded-2xl border border-slate-200 bg-white/70 px-4 py-3.5 text-sm text-slate-900 shadow-sm outline-none transition focus:border-primary focus:ring-2 focus:ring-primary/15"
+              placeholder=" "
+              required
+            />
+            <label for="qualification" class="field-label">
+              Qualification <span class="text-red-500">*</span>
+            </label>
+            <p id="qualification-error" class="text-red-500 text-xs mt-1 hidden"></p>
+          </div>
+
+          <div class="field-shell">
+            <span class="field-icon">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c-1.657 0-3 1.343-3 3v5h6v-5c0-1.657-1.343-3-3-3z"/>
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 20h14M7 8a5 5 0 0110 0"/>
+              </svg>
+            </span>
+            <input
+              type="text"
+              id="experience"
+              name="experience"
+              class="field-input w-full rounded-2xl border border-slate-200 bg-white/70 px-4 py-3.5 text-sm text-slate-900 shadow-sm outline-none transition focus:border-primary focus:ring-2 focus:ring-primary/15"
+              placeholder=" "
+              required
+            />
+            <label for="experience" class="field-label">
+              Experience <span class="text-red-500">*</span>
+            </label>
+            <p id="experience-error" class="text-red-500 text-xs mt-1 hidden"></p>
+          </div>
+
+          <button
+            type="submit"
+            id="submit-btn"
+            class="w-full py-3.5 rounded-2xl font-semibold text-white bg-gradient-to-r from-secondary via-primary to-primary hover:via-secondary hover:to-accent transition-all duration-300 hover:shadow-xl hover:scale-[1.02] flex items-center justify-center gap-2 disabled:opacity-70 disabled:cursor-not-allowed disabled:hover:scale-100"
+          >
+            <span id="btn-text">Register as Volunteer</span>
+            <span id="btn-spinner" class="spinner spinner-dark hidden"></span>
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+  <script>
+    initForm('volunteer-form', 'http://localhost:5000/api/volunteer/register', 'Volunteer');
+  </script>
+</body>
+</html>

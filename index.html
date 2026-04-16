@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Marathi Vidhyan Parishad</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: '#1d4ed8',   // blue
+            secondary: '#f97316', // saffron
+            accent: '#38bdf8',
+            dark: '#020617',
+          }
+        }
+      }
+    }
+  </script>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+</head>
+<body class="font-sans antialiased overflow-x-hidden bg-slate-950 text-slate-50">
+  <!-- Glass Navbar -->
+  <nav id="navbar" class="fixed top-0 left-0 right-0 z-50 transition-all duration-300 nav-glass">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16 md:h-20">
+        <a href="index.html" class="flex items-center gap-2 group">
+          <div class="w-10 h-10 rounded-2xl bg-gradient-to-br from-secondary via-primary to-accent flex items-center justify-center shadow-lg group-hover:scale-105 transition-transform">
+            <span class="text-white font-bold text-xs leading-tight">
+              MVP
+            </span>
+          </div>
+          <span class="font-display font-bold text-lg sm:text-xl text-slate-50">
+            Marathi Vidnyan Parishad
+          </span>
+        </a>
+        <div class="hidden md:flex items-center gap-6 lg:gap-8">
+          <a href="#home" class="nav-link text-sm lg:text-base">Home</a>
+          <a href="#stats" class="nav-link text-sm lg:text-base">Impact</a>
+          <a href="#about" class="nav-link text-sm lg:text-base">About</a>
+          <a href="volunteer.html" class="nav-link text-sm lg:text-base">Volunteer</a>
+          <a href="educator.html" class="nav-link text-sm lg:text-base">Educator</a>
+          <button
+            id="lang-toggle"
+            class="ml-4 inline-flex items-center gap-1 rounded-full border border-white/40 bg-white/10 px-3 py-1.5 text-xs font-semibold uppercase tracking-wide text-slate-50 shadow-sm hover:bg-white/20 transition"
+          >
+            <span id="lang-toggle-label">मराठी</span>
+          </button>
+        </div>
+        <button id="mobile-menu-btn" class="md:hidden p-2 rounded-lg hover:bg-white/10 transition-colors">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+          </svg>
+        </button>
+      </div>
+      <div id="mobile-menu" class="hidden md:hidden pb-4">
+        <div class="flex flex-col gap-3">
+          <a href="#home" class="nav-link py-2 text-sm">Home</a>
+          <a href="#stats" class="nav-link py-2 text-sm">Impact</a>
+          <a href="#about" class="nav-link py-2 text-sm">About</a>
+          <a href="volunteer.html" class="nav-link py-2 text-sm">Volunteer</a>
+          <a href="educator.html" class="nav-link py-2 text-sm">Educator</a>
+          <button
+            id="lang-toggle-mobile"
+            class="mt-2 inline-flex items-center justify-start gap-2 rounded-full border border-white/40 bg-white/5 px-3 py-1.5 text-xs font-semibold uppercase tracking-wide text-slate-50 shadow-sm"
+          >
+            <span>Language</span>
+            <span id="lang-toggle-mobile-label">मराठी</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero-gradient min-h-screen flex items-center pt-20 relative overflow-hidden">
+    <div class="absolute inset-0 hero-pattern opacity-10"></div>
+    <div class="absolute top-16 right-0 w-72 h-72 bg-secondary/30 rounded-full blur-3xl"></div>
+    <div class="absolute bottom-24 left-0 w-96 h-96 bg-primary/30 rounded-full blur-3xl"></div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 relative z-10">
+      <div class="text-center max-w-4xl mx-auto reveal-on-scroll">
+        <p
+          class="inline-flex items-center gap-2 rounded-full bg-white/10 px-4 py-1 text-xs font-semibold uppercase tracking-[0.25em] text-slate-100 mb-4"
+          data-en="Official NGO Portal"
+          data-mr="अधिकृत स्वयंसेवक पोर्टल"
+        >
+          Official NGO Portal
+        </p>
+        <h1
+          class="font-display text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-extrabold mb-4 bg-clip-text text-transparent bg-gradient-to-r from-secondary via-amber-300 to-white drop-shadow-sm"
+          data-en="Maharashtra Vidnyan Parishad"
+          data-mr="महाराष्ट्र विज्ञान परिषद"
+        >
+          Maharashtra Vidnyan Parishad
+        </h1>
+        <p
+          class="text-lg sm:text-xl md:text-2xl text-slate-100 mb-2 font-semibold"
+          data-en="Volunteer & Science Educator Portal"
+          data-mr="स्वयंसेवक व विज्ञान शिक्षक नोंदणी पोर्टल"
+        >
+          Volunteer & Science Educator Portal
+        </p>
+        <p
+          class="text-sm sm:text-base text-slate-200 mb-6"
+          data-en="“महाराष्ट्र विज्ञान परिषद स्वयंसेवक व विज्ञान शिक्षक नोंदणी पोर्टल”"
+          data-mr="“महाराष्ट्र विज्ञान परिषद स्वयंसेवक व विज्ञान शिक्षक नोंदणी पोर्टल”"
+        >
+          “महाराष्ट्र विज्ञान परिषद स्वयंसेवक व विज्ञान शिक्षक नोंदणी पोर्टल”
+        </p>
+        <p
+          class="text-base sm:text-lg text-slate-100/90 mb-10 max-w-2xl mx-auto"
+          data-en="Join our state-wide movement to nurture scientific temper and make quality science education accessible across Maharashtra."
+          data-mr="महाराष्ट्रभर वैज्ञानिक दृष्टी जोपासण्यासाठी आणि दर्जेदार विज्ञान शिक्षण सर्वांसाठी उपलब्ध करण्यासाठी आमच्या राज्यव्यापी उपक्रमात सहभागी व्हा."
+        >
+          Join our state-wide movement to nurture scientific temper and make quality science education accessible across Maharashtra.
+        </p>
+        <div class="flex flex-col sm:flex-row gap-4 justify-center">
+          <a
+            href="volunteer.html"
+            class="inline-flex items-center justify-center gap-2 rounded-2xl bg-white/95 px-8 py-4 text-sm sm:text-base font-semibold text-slate-900 shadow-xl shadow-slate-900/40 hover:-translate-y-0.5 hover:shadow-2xl hover:bg-white transition"
+          >
+            <span data-en="Register as Volunteer" data-mr="स्वयंसेवक नोंदणी">Register as Volunteer</span>
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7l5 5m0 0l-5 5m5-5H6"/>
+            </svg>
+          </a>
+          <a
+            href="educator.html"
+            class="inline-flex items-center justify-center gap-2 rounded-2xl border border-white/70 bg-white/10 px-8 py-4 text-sm sm:text-base font-semibold text-slate-50 shadow-lg hover:bg-white/15 hover:-translate-y-0.5 hover:shadow-2xl transition"
+          >
+            <span data-en="Register as Science Educator" data-mr="विज्ञान शिक्षक नोंदणी">
+              Register as Science Educator
+            </span>
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </div>
+    <div class="absolute bottom-8 left-1/2 -translate-x-1/2 animate-bounce">
+      <svg class="w-8 h-8 text-white/60" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3"/>
+      </svg>
+    </div>
+  </section>
+
+  <!-- Statistics Section -->
+  <section id="stats" class="py-20 bg-slate-950/90 text-slate-50 relative">
+    <div class="absolute inset-x-0 -top-10 h-24 bg-gradient-to-b from-slate-900/40 to-transparent pointer-events-none"></div>
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
+      <div class="text-center mb-12 reveal-on-scroll">
+        <h2
+          class="font-display text-3xl md:text-4xl font-bold mb-3"
+          data-en="Our Growing Impact in Maharashtra"
+          data-mr="महाराष्ट्रातील आमची विज्ञान यात्रा"
+        >
+          Our Growing Impact in Maharashtra
+        </h2>
+        <p
+          class="text-sm sm:text-base text-slate-200 max-w-2xl mx-auto"
+          data-en="Every registration strengthens a grassroots network of science ambassadors across districts."
+          data-mr="प्रत्येक नोंदणी महाराष्ट्रातील विज्ञानदूतांचा भक्कम जाळे अधिक मजबूत करते."
+        >
+          Every registration strengthens a grassroots network of science ambassadors across districts.
+        </p>
+      </div>
+      <div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-4 reveal-on-scroll">
+        <div class="card-hover rounded-2xl bg-slate-900/70 border border-slate-700/70 p-6 flex flex-col gap-2">
+          <span class="text-xs font-semibold uppercase tracking-[0.25em] text-emerald-300/90">
+            Volunteers
+          </span>
+          <div class="flex items-baseline gap-2">
+            <span class="stat-number text-3xl md:text-4xl font-extrabold text-emerald-400" data-count-target="850">
+              0
+            </span>
+            <span class="text-sm text-slate-300">+</span>
+          </div>
+          <p class="text-xs sm:text-sm text-slate-300">
+            Volunteers registered to support science outreach programs.
+          </p>
+        </div>
+        <div class="card-hover rounded-2xl bg-slate-900/70 border border-slate-700/70 p-6 flex flex-col gap-2">
+          <span class="text-xs font-semibold uppercase tracking-[0.25em] text-sky-300/90">
+            Science Educators
+          </span>
+          <div class="flex items-baseline gap-2">
+            <span class="stat-number text-3xl md:text-4xl font-extrabold text-sky-300" data-count-target="320">
+              0
+            </span>
+            <span class="text-sm text-slate-300">+</span>
+          </div>
+          <p class="text-xs sm:text-sm text-slate-300">
+            Passionate educators conducting engaging science sessions.
+          </p>
+        </div>
+        <div class="card-hover rounded-2xl bg-slate-900/70 border border-slate-700/70 p-6 flex flex-col gap-2">
+          <span class="text-xs font-semibold uppercase tracking-[0.25em] text-amber-300/90">
+            Districts
+          </span>
+          <div class="flex items-baseline gap-2">
+            <span class="stat-number text-3xl md:text-4xl font-extrabold text-amber-300" data-count-target="30">
+              0
+            </span>
+            <span class="text-sm text-slate-300">/36</span>
+          </div>
+          <p class="text-xs sm:text-sm text-slate-300">
+            Districts in Maharashtra already covered by MVP programs.
+          </p>
+        </div>
+        <div class="card-hover rounded-2xl bg-slate-900/70 border border-slate-700/70 p-6 flex flex-col gap-2">
+          <span class="text-xs font-semibold uppercase tracking-[0.25em] text-fuchsia-300/90">
+            Science Programs
+          </span>
+          <div class="flex items-baseline gap-2">
+            <span class="stat-number text-3xl md:text-4xl font-extrabold text-fuchsia-300" data-count-target="1200">
+              0
+            </span>
+            <span class="text-sm text-slate-300">+</span>
+          </div>
+          <p class="text-xs sm:text-sm text-slate-300">
+            Hands-on workshops, camps and awareness activities conducted.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="py-24 bg-slate-50 relative">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-16 reveal-on-scroll">
+        <h2
+          class="font-display text-3xl md:text-4xl font-bold text-slate-900 mb-2"
+          data-en="About Maharashtra Vidnyan Parishad"
+          data-mr="महाराष्ट्र विज्ञान परिषद परिचय"
+        >
+          About Maharashtra Vidnyan Parishad
+        </h2>
+        <p
+          class="text-sm sm:text-base text-slate-600"
+          data-en="Promoting scientific temper and evidence-based thinking since 1966."
+          data-mr="वैज्ञानिक दृष्टिकोन आणि पुराव्याधारित विचारसरणी रुजविण्यासाठी १९६६ पासून कार्यरत."
+        >
+          Promoting scientific temper and evidence-based thinking since 1966.
+        </p>
+      </div>
+      <div class="grid md:grid-cols-2 gap-12 items-start reveal-on-scroll">
+        <div class="space-y-5">
+          <p class="text-base sm:text-lg text-slate-800 leading-relaxed">
+            Maharashtra Vidnyan Parishad (MVP) is a people-driven science movement dedicated to nurturing curiosity,
+            critical thinking and scientific awareness among citizens of Maharashtra. Through local chapters, schools,
+            colleges and community spaces, MVP builds bridges between scientists, educators and the public.
+          </p>
+          <p class="text-base sm:text-lg text-slate-800 leading-relaxed">
+            Our network of volunteers and science educators conduct demonstrations, talks, exhibitions, science
+            festivals and community programs that make science engaging, inclusive and rooted in everyday life.
+          </p>
+          <div class="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm">
+            <p class="text-sm sm:text-base text-slate-700 mb-1 font-semibold">
+              मराठीमध्ये आमचे ध्येय:
+            </p>
+            <p class="text-sm sm:text-base text-slate-700 leading-relaxed">
+              महाराष्ट्रातील सर्व स्तरातील नागरिकांमध्ये वैज्ञानिक दृष्टी, प्रश्न विचारण्याची सवय आणि
+              पुराव्यावर आधारित विचारसरणी दृढ करणे — हे महाराष्ट्र विज्ञान परिषदेचे मुख्य ध्येय आहे.
+            </p>
+          </div>
+        </div>
+        <div class="grid sm:grid-cols-2 gap-6">
+          <div class="card-hover p-6 rounded-2xl bg-white border border-slate-200 shadow-sm flex flex-col gap-3">
+            <div class="text-4xl mb-1">🤝</div>
+            <h3 class="font-semibold text-lg text-slate-900 mb-1">Volunteers</h3>
+            <p class="text-sm text-slate-600">
+              Support community events, logistics, outreach and on-ground coordination to take science to every corner
+              of Maharashtra.
+            </p>
+          </div>
+          <div class="card-hover p-6 rounded-2xl bg-white border border-slate-200 shadow-sm flex flex-col gap-3">
+            <div class="text-4xl mb-1">📚</div>
+            <h3 class="font-semibold text-lg text-slate-900 mb-1">Science Educators</h3>
+            <p class="text-sm text-slate-600">
+              Design and deliver interactive sessions, activities and workshops that spark scientific curiosity in
+              students and communities.
+            </p>
+          </div>
+          <div class="card-hover p-6 rounded-2xl bg-slate-900 text-slate-50 border border-slate-800 shadow-sm sm:col-span-2">
+            <h3 class="font-semibold text-lg mb-2">
+              Mission · ध्येय
+            </h3>
+            <p class="text-sm sm:text-base text-slate-100/90">
+              To build a confident, scientifically informed Maharashtra where citizens question, verify and embrace
+              evidence-based thinking — विज्ञानावर प्रेम करणारा आणि अंधश्रद्धेला नाकारणारा समाज घडवणे.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Section -->
+  <section class="py-20 hero-gradient relative">
+    <div class="absolute inset-0 hero-pattern opacity-5"></div>
+    <div class="max-w-4xl mx-auto px-4 text-center relative z-10">
+      <h2
+        class="font-display text-3xl md:text-4xl font-bold text-white mb-4"
+        data-en="Ready to Shape a Scientific Maharashtra?"
+        data-mr="वैज्ञानिक महाराष्ट्र घडवायला तयार आहात का?"
+      >
+        Ready to Shape a Scientific Maharashtra?
+      </h2>
+      <p
+        class="text-white/90 text-base sm:text-lg mb-8"
+        data-en="Choose your path below and become part of a state-wide network of science champions."
+        data-mr="तुमची भूमिका निवडा आणि विज्ञानप्रेमींच्या राज्यव्यापी जाळ्याचा भाग बना."
+      >
+        Choose your path below and become part of a state-wide network of science champions.
+      </p>
+      <div class="flex flex-col sm:flex-row gap-4 justify-center">
+        <a
+          href="volunteer.html"
+          class="inline-flex items-center justify-center px-8 py-3 rounded-2xl font-semibold text-primary bg-white hover:bg-slate-100 transition-all duration-300 hover:scale-[1.02] shadow-lg"
+        >
+          <span data-en="Register as Volunteer" data-mr="स्वयंसेवक नोंदणी">Register as Volunteer</span>
+        </a>
+        <a
+          href="educator.html"
+          class="inline-flex items-center justify-center px-8 py-3 rounded-2xl font-semibold text-white border-2 border-white/80 hover:bg-white/10 transition-all duration-300 hover:scale-[1.02]"
+        >
+          <span data-en="Register as Science Educator" data-mr="विज्ञान शिक्षक नोंदणी">
+            Register as Science Educator
+          </span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-slate-950 text-slate-100 pt-14 pb-8">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid gap-10 md:grid-cols-4 mb-10">
+        <div class="md:col-span-2 space-y-4">
+          <div class="flex items-center gap-3">
+            <div class="w-11 h-11 rounded-2xl bg-gradient-to-br from-secondary via-primary to-accent flex items-center justify-center shadow-lg">
+              <span class="font-bold text-lg">MVP</span>
+            </div>
+            <div>
+              <p class="font-display text-lg font-semibold leading-tight">Maharashtra Vidnyan Parishad</p>
+              <p class="text-xs text-slate-300">
+                विज्ञानासाठी समर्पित लोकचळवळ · Science for Society
+              </p>
+            </div>
+          </div>
+          <p class="text-xs sm:text-sm text-slate-300 max-w-md">
+            Maharashtra Vidnyan Parishad is a non-profit organization dedicated to spreading scientific temper,
+            critical inquiry and evidence-based thinking through grassroots programs across Maharashtra.
+          </p>
+        </div>
+        <div>
+          <h4 class="font-semibold mb-4 text-sm tracking-wide uppercase text-slate-200">Quick Links</h4>
+          <ul class="space-y-2 text-sm text-slate-300">
+            <li><a href="#home" class="hover:text-secondary transition-colors">Home</a></li>
+            <li><a href="#stats" class="hover:text-secondary transition-colors">Impact</a></li>
+            <li><a href="#about" class="hover:text-secondary transition-colors">About MVP</a></li>
+            <li><a href="volunteer.html" class="hover:text-secondary transition-colors">Volunteer Registration</a></li>
+            <li><a href="educator.html" class="hover:text-secondary transition-colors">Educator Registration</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="font-semibold mb-4 text-sm tracking-wide uppercase text-slate-200">Contact</h4>
+          <p class="text-sm text-slate-300">
+            Maharashtra Vidnyan Parishad<br/>
+            Pune, Maharashtra, India
+          </p>
+          <p class="mt-3 text-sm text-slate-300">
+            Email: <a href="mailto:info@mvp.org" class="hover:text-secondary">info@mvp.org</a>
+          </p>
+          <div class="mt-4 flex gap-3">
+            <a href="#" class="w-9 h-9 rounded-full bg-slate-800 flex items-center justify-center hover:bg-secondary/80 transition-colors" aria-label="Facebook">
+              <span class="text-sm font-semibold">f</span>
+            </a>
+            <a href="#" class="w-9 h-9 rounded-full bg-slate-800 flex items-center justify-center hover:bg-secondary/80 transition-colors" aria-label="Twitter">
+              <span class="text-sm font-semibold">X</span>
+            </a>
+            <a href="#" class="w-9 h-9 rounded-full bg-slate-800 flex items-center justify-center hover:bg-secondary/80 transition-colors" aria-label="Instagram">
+              <span class="text-sm font-semibold">IG</span>
+            </a>
+            <a href="#" class="w-9 h-9 rounded-full bg-slate-800 flex items-center justify-center hover:bg-secondary/80 transition-colors" aria-label="YouTube">
+              <span class="text-sm font-semibold">YT</span>
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="border-t border-slate-800 pt-4 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-slate-400">
+        <p>&copy; 2026 Maharashtra Vidnyan Parishad. All rights reserved.</p>
+        <p>Designed for volunteers & science educators in Maharashtra.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
